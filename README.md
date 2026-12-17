@@ -266,6 +266,7 @@
 | [0263-ugly-number](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0342-power-of-four) |
+| [0367-valid-perfect-square](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0367-valid-perfect-square) |
 | [0445-add-two-numbers-ii](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0445-add-two-numbers-ii) |
 | [0507-perfect-number](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0509-fibonacci-number) |
@@ -349,6 +350,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0287-find-the-duplicate-number) |
+| [0367-valid-perfect-square](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0367-valid-perfect-square) |
 | [0658-find-k-closest-elements](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0658-find-k-closest-elements) |
 | [0704-binary-search](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0713-subarray-product-less-than-k) |
