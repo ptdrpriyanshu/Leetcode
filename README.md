@@ -366,6 +366,7 @@
 | [0268-missing-number](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0342-power-of-four](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0342-power-of-four) |
+| [0476-number-complement](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0476-number-complement) |
 | [2206-divide-array-into-equal-pairs](https://github.com/ptdrpriyanshu/Leetcode/tree/master/2206-divide-array-into-equal-pairs) |
 ## Sorting
 |  |
