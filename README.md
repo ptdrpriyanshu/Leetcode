@@ -688,4 +688,8 @@
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0973-k-closest-points-to-origin) |
+## Database
+|  |
+| ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/ptdrpriyanshu/Leetcode/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
