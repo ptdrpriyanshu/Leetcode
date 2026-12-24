@@ -22,6 +22,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0459-repeated-substring-pattern](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0459-repeated-substring-pattern) |
 | [0500-keyboard-row](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0500-keyboard-row) |
+| [0551-student-attendance-record-i](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0551-student-attendance-record-i) |
 | [0567-permutation-in-string](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0567-permutation-in-string) |
 | [0678-valid-parenthesis-string](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0680-valid-palindrome-ii](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0680-valid-palindrome-ii) |
