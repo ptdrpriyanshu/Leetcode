@@ -1,31 +1,30 @@
 class Solution {
 public:
-    int fun(int n) {
-        int sum = 0;
+    int happy(int n)
+    {
+        int newnumber = 0;
 
-        while (n > 0) {
-            int d = n % 10;
-            sum += d * d;
-            n = n / 10;
+        while(n > 0)
+        {
+            int digit = n % 10;
+            newnumber += digit * digit;
+            n /= 10;
         }
 
-        return sum;
+        return newnumber;
     }
 
     bool isHappy(int n) {
+
         int slow = n;
-        int fast = n;
+        int fast = happy(n);
 
-        do {
-            slow = fun(slow);
-            fast = fun(fun(fast));
+        while(slow != fast)
+        {
+            slow = happy(slow);
+            fast = happy(happy(fast));
+        }
 
-            if (slow == fast && slow != 1) {
-                return false;
-            }
-
-        } while (fast != 1);
-
-        return true;
+        return slow == 1;
     }
 };
