@@ -722,5 +722,6 @@
 | [0183-customers-who-never-order](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0183-customers-who-never-order) |
 | [0577-employee-bonus](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0577-employee-bonus) |
 | [0595-big-countries](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0595-big-countries) |
+| [1068-product-sales-analysis-i](https://github.com/ptdrpriyanshu/Leetcode/tree/master/1068-product-sales-analysis-i) |
 | [1757-recyclable-and-low-fat-products](https://github.com/ptdrpriyanshu/Leetcode/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
