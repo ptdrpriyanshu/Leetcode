@@ -146,6 +146,7 @@
 | [0605-can-place-flowers](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0605-can-place-flowers) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0658-find-k-closest-elements](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0658-find-k-closest-elements) |
+| [0665-non-decreasing-array](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0665-non-decreasing-array) |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0692-top-k-frequent-words](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0692-top-k-frequent-words) |
 | [0704-binary-search](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0704-binary-search) |
