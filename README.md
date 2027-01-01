@@ -377,6 +377,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0367-valid-perfect-square](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0367-valid-perfect-square) |
 | [0658-find-k-closest-elements](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0658-find-k-closest-elements) |
@@ -730,4 +731,8 @@
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/ptdrpriyanshu/Leetcode/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/ptdrpriyanshu/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
